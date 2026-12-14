@@ -402,35 +402,6 @@
       color: var(--sand);
     }
 
-
-    /* ── DRESSES ── */
-    .dresses { background: var(--cream); padding: 100px 48px; }
-    .dresses-inner { max-width: 1100px; margin: 0 auto; }
-    .dresses-header { text-align: center; margin-bottom: 56px; }
-    .dresses-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-    .dress-card { background: var(--warm-white); border: 1px solid var(--divider); display: flex; flex-direction: column; transition: transform .3s, box-shadow .3s; }
-    .dress-card:hover { transform: translateY(-4px); box-shadow: 0 24px 48px rgba(123,63,46,0.12); }
-    .dress-visual { aspect-ratio: 4/5; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
-    .dress-visual img { width: 100%; height: 100%; object-fit: cover; }
-    .dress-visual svg { width: 46%; height: auto; }
-    .dress-badge { position: absolute; top: 16px; left: 16px; background: var(--clay); color: #fff; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; padding: 6px 12px; }
-    .dress-body { padding: 26px 26px 28px; display: flex; flex-direction: column; flex: 1; }
-    .dress-name { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 400; margin-bottom: 8px; }
-    .dress-desc { font-size: 13px; line-height: 1.8; color: var(--muted); font-weight: 300; margin-bottom: 18px; flex: 1; }
-    .dress-sizes { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 20px; }
-    .dress-sizes span { font-size: 11px; letter-spacing: .08em; border: 1px solid var(--divider); padding: 4px 9px; color: var(--charcoal); }
-    .dress-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid var(--divider); padding-top: 18px; }
-    .dress-price { font-family: 'Cormorant Garamond', serif; font-size: 20px; color: var(--clay); }
-    .dress-order { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--clay); text-decoration: none; border-bottom: 1px solid var(--clay); padding-bottom: 2px; white-space: nowrap; }
-    .dress-order:hover { color: var(--clay-light); border-color: var(--clay-light); }
-    .order-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--divider); margin-top: 64px; }
-    .order-step { background: var(--cream); padding: 36px 28px; text-align: center; }
-    .order-step b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 300; font-style: italic; color: var(--sand); line-height: 1; margin-bottom: 10px; }
-    .order-step p { font-size: 13px; color: var(--muted); line-height: 1.7; font-weight: 300; }
-    @media (max-width: 900px) { .dresses-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 768px) { .dresses { padding: 70px 24px; } .order-steps { grid-template-columns: 1fr; } }
-    @media (max-width: 520px) { .dresses-grid { grid-template-columns: 1fr; } }
-
     /* ── CONTACT ── */
     .contact {
       background: var(--clay);
@@ -617,7 +588,6 @@
   <ul class="nav-links">
     <li><a href="#about">О нас</a></li>
     <li><a href="#collection">Коллекция</a></li>
-    <li><a href="#dresses">Платья</a></li>
     <li><a href="#contact">Контакты</a></li>
   </ul>
 </nav>
@@ -734,7 +704,7 @@
         </div>
       </div>
       <div class="collection-meta">
-        <div class="collection-name"><a href="#dresses" style="color:inherit;text-decoration:none">Платья →</a></div>
+        <div class="collection-name">Платья</div>
         <div class="collection-tag">Грация · Скромность</div>
       </div>
     </div>
@@ -757,23 +727,6 @@
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
       Смотреть все в Instagram
     </a>
-  </div>
-</section>
-
-<!-- DRESSES -->
-<section class="dresses" id="dresses">
-  <div class="dresses-inner">
-    <div class="dresses-header fade-in">
-      <span class="section-label">Каталог</span>
-      <h2 class="section-title">Платья <em>Qamar Sulu</em></h2>
-      <p class="section-body" style="margin: 0 auto; text-align: center;">Закрытые силуэты, свободный крой и длина в пол. Выберите модель — мы подскажем размер и наличие в WhatsApp.</p>
-    </div>
-    <div class="dresses-grid" id="dressesGrid"></div>
-    <div class="order-steps fade-in">
-      <div class="order-step"><b>1</b><p>Выберите платье и нажмите «Заказать»</p></div>
-      <div class="order-step"><b>2</b><p>Уточним размер, цвет и наличие в WhatsApp</p></div>
-      <div class="order-step"><b>3</b><p>Доставка по Астане или самовывоз</p></div>
-    </div>
   </div>
 </section>
 
@@ -808,37 +761,6 @@
     <a href="https://www.instagram.com/ai.suluym" target="_blank">Instagram</a>
   </div>
 </footer>
-
-<script>
-  // ── Платья: замените img на фото (например "dress-1.jpg") и укажите цену ──
-  const DRESSES = [
-    { name: "Платье-абая", desc: "Свободный крой и длина в пол. Подходит и на каждый день, и для особых случаев.", price: "", img: "", badge: "Хит", bg: "#E8DDD4", c: "#7B3F2E" },
-    { name: "Повседневное платье", desc: "Мягкая ткань и удобная посадка для учёбы, работы и прогулок.", price: "", img: "", bg: "#DDD4C8", c: "#A05C44" },
-    { name: "Праздничное платье", desc: "Нарядная модель с деликатной отделкой для торжеств и праздников.", price: "", img: "", badge: "Новинка", bg: "#E4D8CC", c: "#8E5A3C" },
-    { name: "Платье с поясом", desc: "Подчёркивает силуэт и при этом остаётся закрытым и скромным.", price: "", img: "", bg: "#EDE3D8", c: "#6E4A38" },
-    { name: "Трикотажное платье", desc: "Тёплое и уютное платье на прохладный сезон.", price: "", img: "", bg: "#D8CCBE", c: "#7B3F2E" },
-    { name: "Летнее платье", desc: "Лёгкая дышащая ткань для жарких дней — закрыто и не жарко.", price: "", img: "", bg: "#EFE6DA", c: "#A07A55" },
-  ];
-  const SIZES = ["S","M","L","XL","XXL"];
-  const WA = "77788327216";
-  const dressSvg = c => `<svg viewBox="0 0 120 220" fill="none"><path d="M44 18 Q60 6 76 18" stroke="${c}" stroke-width="2"/><path d="M44 18 L36 30 L22 70 L30 74 L42 46 L40 88 L18 210 L102 210 L80 88 L78 46 L90 74 L98 70 L84 30 L76 18 Q60 30 44 18 Z" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-width="1.6" stroke-linejoin="round"/><path d="M40 88 Q60 96 80 88" stroke="${c}" stroke-width="1.4"/><path d="M50 96 L44 208 M70 96 L76 208" stroke="${c}" stroke-width=".8" stroke-opacity=".5"/></svg>`;
-  document.getElementById("dressesGrid").innerHTML = DRESSES.map(d => `
-    <div class="dress-card fade-in">
-      <div class="dress-visual" style="background: linear-gradient(160deg, ${d.bg} 0%, #F7F2EC 100%);">
-        ${d.badge ? `<span class="dress-badge">${d.badge}</span>` : ""}
-        ${d.img ? `<img src="${d.img}" alt="${d.name}">` : dressSvg(d.c)}
-      </div>
-      <div class="dress-body">
-        <div class="dress-name">${d.name}</div>
-        <div class="dress-desc">${d.desc}</div>
-        <div class="dress-sizes">${SIZES.map(x => `<span>${x}</span>`).join("")}</div>
-        <div class="dress-foot">
-          <span class="dress-price">${d.price || "Цена по запросу"}</span>
-          <a class="dress-order" target="_blank" href="https://wa.me/${WA}?text=${encodeURIComponent("Здравствуйте! Хочу заказать: " + d.name + ". Подскажите размеры и цену.")}">Заказать</a>
-        </div>
-      </div>
-    </div>`).join("");
-</script>
 
 <script>
   // Scroll fade-in
